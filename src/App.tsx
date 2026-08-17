@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { invoke } from "@tauri-apps/api/core";
+import { Analytics } from "@vercel/analytics/react";
 import "./App.css";
 
 declare global {
@@ -444,6 +445,7 @@ function App() {
   }
 
   return (
+    <>
     <main className="app-shell">
       <header className="app-header">
         <h1>Image Prompt Extractor</h1>
@@ -617,6 +619,8 @@ function App() {
         </article>
       </section>
     </main>
+    <Analytics />
+    </>
   );
 }
 
